@@ -1,0 +1,1 @@
+Different projects that come along such as esp32 projects, raspberry pi and other stuff
