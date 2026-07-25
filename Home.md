@@ -1,1 +1,1 @@
-Welcome to the Home-Labs-Projects-IT-Related-Things wiki!
+Documentation for my learning
