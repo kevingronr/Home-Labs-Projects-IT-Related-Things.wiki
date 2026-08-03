@@ -12,3 +12,5 @@ The path to taking different Certificates.
 - Google AI Professional Certificate
 
 (8/1/2026) I decided to enroll myself in a Coursera course for the Google AI Professional Cert. It was offered for free this time so I decided to take the opportunity to learn more about AI, which is a huge part of IT and the future. I'm going to try and take the cert in about 4 days since the course is roughly 8 hours long and I have 7 days of my trial on Coursera. That means I would have to put in 2 hours a day for 4 days in order to complete the course and get the Certificate!
+
+(8/3/2026) I decided to lock in and got the whole course done in just 3 days instead. I am now officially Google AI Professional certified!
